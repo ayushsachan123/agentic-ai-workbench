@@ -1,0 +1,16 @@
+{
+    "title": "Student",
+    "description": "A student object that contains the name of the student.",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string"
+        },
+        "age": {
+            "type": "integer"
+        }
+    },
+    "required": [
+        "name"
+    ]
+}
