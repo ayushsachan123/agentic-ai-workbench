@@ -1,0 +1,16 @@
+id,name,age,department,salary,city,experience_years
+1,Arjun Sharma,28,Engineering,85000,Mumbai,4
+2,Priya Verma,32,Data Science,95000,Bangalore,7
+3,Rahul Mehta,25,Engineering,70000,Hyderabad,2
+4,Sneha Patel,30,Product Management,90000,Pune,6
+5,Arjun Singh,35,Engineering,110000,Delhi,10
+6,Nisha Gupta,27,Marketing,65000,Chennai,3
+7,Vikram Rao,40,Data Science,130000,Bangalore,15
+8,Ananya Joshi,29,HR,60000,Mumbai,5
+9,Karan Kapoor,33,Engineering,100000,Hyderabad,8
+10,Deepika Nair,31,Finance,80000,Pune,6
+11,Rohan Bose,26,Marketing,62000,Kolkata,2
+12,Meera Iyer,38,Product Management,115000,Bangalore,13
+13,Amit Kumar,24,Engineering,68000,Delhi,1
+14,Simran Kaur,36,Data Science,125000,Mumbai,11
+15,Nikhil Tiwari,29,Finance,75000,Chennai,4
